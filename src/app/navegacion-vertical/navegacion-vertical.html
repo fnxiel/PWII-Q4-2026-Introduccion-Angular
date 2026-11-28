@@ -1,0 +1,20 @@
+<h1 class="centrado texto-negro">Grupo de enlaces</h1>
+
+<!-- AccionMenu -->
+<div class="centrado accion-menu">
+    <p class="centrado">Esta es la accion del menu</p>
+    <button>{{accionMenu}}</button>
+</div>
+<hr/>
+
+<!-- GruposEnlace -->
+<div>
+    @for (grupo of grupos; track $index) {
+        <app-grupo-enlaces [titulo]="grupo.titulo" [enlaces]="grupo.enlaces"/>
+    }
+</div>
+
+<!-- FooterMenu -->
+ <footer class="centrado">
+    <p>{{footerMenu}}</p>
+ </footer>

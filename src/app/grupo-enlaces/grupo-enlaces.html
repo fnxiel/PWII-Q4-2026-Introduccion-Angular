@@ -1,0 +1,16 @@
+@if (titulo) {
+  <h2>{{ titulo }}</h2>
+}
+
+<!-- @else {
+  <h2>No se definió un título</h2>
+} -->
+
+@for (enlace of enlaces; track $index) {
+  <app-enlace-menu-lateral
+    [icono]="enlace.icono"
+    [nombre]="enlace.nombre"
+    [url]="enlace.url">
+  </app-enlace-menu-lateral>
+}
+<hr>
