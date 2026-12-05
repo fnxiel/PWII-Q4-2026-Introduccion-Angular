@@ -1,0 +1,14 @@
+ul{
+    background-color: #f8f9fa;
+    padding: 10px;
+    border-radius: 5px;
+    list-style-type: none;
+
+}
+
+li{
+    padding: 5px;
+    margin-bottom: 1em;
+    border-bottom: 1px solid #dee2e6;
+}
+

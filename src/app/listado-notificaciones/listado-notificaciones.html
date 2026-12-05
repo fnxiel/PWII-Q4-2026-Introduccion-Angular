@@ -1,0 +1,22 @@
+<h1>{{servicioNotificaciones.titulo}}</h1>
+
+<button (click)="servicioNotificaciones.agregarNotificacion({titulo: 'Nueva Notificación', descripcion: 'Esta notificacion es de informacion', tipo: 'info'})">Agregar Notificación</button>
+<button (click)="servicioNotificaciones.agregarNotificacion({titulo: 'Nueva Notificación', descripcion: 'Ocurrio un error', tipo: 'error'})">Agregar Notificación de Error</button>
+<button (click)="servicioNotificaciones.agregarNotificacion({titulo: 'Nueva Notificación', descripcion: 'Esta es una advertencia', tipo: 'advertencia'})">Agregar Notificación de Advertencia</button>
+<button (click)="servicioNotificaciones.agregarNotificacion({titulo: 'Nueva Notificación', descripcion: 'Operación realizada con éxito', tipo: 'exito'})">Agregar Notificación de Éxito</button>
+@if (servicioNotificaciones.notificaciones.length > 0) {
+  <div>
+    <ul>
+        @for (notificacion of servicioNotificaciones.notificaciones; track $index) {
+          <app-notificacion 
+          [titulo]="notificacion.titulo" 
+          [descripcion]="notificacion.descripcion" 
+          [tipo]="notificacion.tipo"/>
+        }
+    </ul>
+    <button (click)="servicioNotificaciones.limpiarNotificaciones()">Limpiar</button>
+  </div>
+} @else {
+    <div>No se encontraron notificaciones</div>
+}
+
