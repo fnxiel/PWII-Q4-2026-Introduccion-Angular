@@ -1,0 +1,12 @@
+<h1>Pokedex</h1>
+
+<p>Este es nuestro pokedex que lee informacion de la pokeapi</p>
+<p>En este momento contamos con informacion de {{ listadoPokemons()?.count }} pokemons</p>
+
+<a href="{{listadoPokemons()?.next}}">Ver siguiente pagina de los pokemons</a>
+
+<ul>
+  @for (pokemon of listadoPokemons()?.results; track $index) {
+    <li><a href="{{pokemon.url}}">{{pokemon.name}}</a></li>
+  }
+</ul>
